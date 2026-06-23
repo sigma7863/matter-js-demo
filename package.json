@@ -13,6 +13,6 @@
   "devDependencies": {
     "@types/matter-js": "^0.19.7",
     "typescript": "^5.4.5",
-    "vite": "^5.2.11"
+    "vite": "^8.1.0"
   }
 }
